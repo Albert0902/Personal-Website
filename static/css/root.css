@@ -12,7 +12,8 @@
 /* 自定义字体 */
 @font-face {
     font-family: "simkai";
-    src: url(../fonts/simkai.ttf);
+    src: url(../fonts/simkai-subset.woff2) format("woff2");
+    font-display: swap;
 }
 
 /* 页面主体：字号/间距随视口宽度自适应，宽屏维持原尺寸 */
