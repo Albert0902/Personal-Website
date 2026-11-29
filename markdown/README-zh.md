@@ -12,7 +12,7 @@
 
 ## 相关信息
 
-网站部署网址：https://albert-site.pages.dev/html/
+网站部署网址：https://albert.sarl
 
 ## 开源相关
 

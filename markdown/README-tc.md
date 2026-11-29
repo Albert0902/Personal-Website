@@ -12,7 +12,7 @@
 
 ## 相關資訊
 
-網站部署網址：https://albert-site.pages.dev/html/
+網站部署網址：https://albert.sarl
 
 ## 開源相關
 
