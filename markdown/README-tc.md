@@ -22,4 +22,4 @@
 
 ### 開源許可
 
-開源協議見<a href="../LICENSE">LICENSE</a> *(Apache協議)*
+開源協議見<a href="../LICENSE">Apache協議</a>。
