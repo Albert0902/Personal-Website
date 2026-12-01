@@ -1,4 +1,4 @@
-<div align="center"><h1>This is My Personal Website</h1></div>
+<div align="center"><h1>This Is My Personal Website</h1></div>
 
 <div align="center">
     <b><a href="README.md">📖 English</a></b>  | 
@@ -22,4 +22,4 @@ The code contains Chinese comments for everyone to read and understand.
 
 ### License
 
-The open source license is in <a href="LICENSE">LICENSE</a> *(Apache License)*
+The open source license is in <a href="LICENSE">Apache License</a>.
