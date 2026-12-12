@@ -1,25 +1,19 @@
-<div align="center"><h1>This Is My Personal Website</h1></div>
-
-<div align="center">
-    <b><a href="README.md">📖 English</a></b>  | 
-    <b><a href="markdown/README-zh.md">📖 简体中文</a></b>  | 
-    <b><a href="markdown/README-tc.md">📖 繁體中文</a></b>
-</div>
+<div align="center"><h1>这是我的个人网站</h1></div>
 
 <div align="center">
     <img src="static/img/logo.png" width="300">
 </div>
 
-## Information
+## 相关信息
 
-Website URL: https://albert.sarl
+网站部署网址：https://albert.sarl
 
-## Open Source
+## 开源相关
 
-### About
+### 开源说明
 
-The code contains Chinese comments for everyone to read and understand.
+代码中含有中文注释，供大家阅读和理解。
 
-### License
+### 开源许可
 
-The open source license is in <a href="LICENSE">Apache License</a>.
+开源协议见<a href="LICENSE">Apache协议</a>。
