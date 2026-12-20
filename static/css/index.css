@@ -252,15 +252,18 @@
     min-width: 150px;
     height: 80px;
     padding: clamp(10px, 1.5vw, 15px);
-    background: var(--card);
+    background: rgba(20, 32, 50, .5);
+    border: .6px solid transparent;
     border-radius: 8px;
     color: #fff;
     text-decoration: none;
-    transition: transform .2s, background .2s;
+    transition: transform .2s, backdrop-filter .2s;
 }
 
+/* 悬停毛玻璃：底色不变，仅叠加背景模糊 */
 .card_item:hover {
-    background: rgba(255, 255, 255, .14);
+    backdrop-filter: blur(60px) saturate(2.2);
+    -webkit-backdrop-filter: blur(60px) saturate(2.2);
     transform: translateY(-2px);
 }
 
