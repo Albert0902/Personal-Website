@@ -161,10 +161,6 @@
     gap: 16px;
     max-width: 90vw;
     max-height: 90vh;
-    padding: 24px;
-    background: var(--card);
-    border-radius: 16px;
-    box-shadow: 0 16px 64px rgba(0, 0, 0, .5);
 }
 
 .qr_popup_content img {
