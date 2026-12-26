@@ -10,10 +10,10 @@
     <link rel="stylesheet" href="static/css/timeline.css">
 </head>
 <body>
-    <!-- 顶部浮动玻璃标签栏 -->
+    <!-- 顶部玻璃标签栏 -->
     <div class="tab_bar">
         <div class="tab_left">
-            <img class="tab_avatar" src="static/img/logo.png">
+            <img class="tab_avatar" src="static/img/logo.png" alt="头像">
             <span class="tab_name">热水袋很热</span>
         </div>
         <div class="tab_center">
@@ -25,14 +25,13 @@
                 <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub">
                 <span class="github_name">GitHub</span>
             </a>
-            <img class="tab_qr" src="static/img/qr_logo.png" onclick="openPopup('qr-popup')">
+            <img class="tab_qr" src="static/img/qr_logo.png" alt="二维码" onclick="openPopup('qr-popup')">
         </div>
     </div>
 
     <!-- 动态背景圆点 -->
     <div id="dots-container" class="dots_container"></div>
 
-    <!-- 主内容 -->
     <div class="main_content">
         <div class="timeline_section">
             <div class="timeline_title">荣誉</div>
@@ -40,7 +39,7 @@
                 <li>
                     <div class="timeline_dot"></div>
                     <div class="timeline_icons">
-                        <img class="timeline_icon" src="https://www.python.org/favicon.ico">
+                        <img class="timeline_icon" src="https://www.python.org/favicon.ico" alt="">
                     </div>
                     <div class="timeline_text">
                         <div>AICE Python语言七级</div>
@@ -55,7 +54,7 @@
     <div class="qr_popup" id="qr-popup">
         <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
         <div class="qr_popup_content">
-            <img src="static/img/qr.png" alt="">
+            <img src="static/img/qr.png" alt="二维码">
         </div>
     </div>
 

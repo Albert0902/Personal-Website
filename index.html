@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="static/css/index.css">
 </head>
 <body>
-    <!-- 顶部浮动玻璃标签栏 -->
+    <!-- 顶部玻璃标签栏 -->
     <div class="tab_bar">
         <div class="tab_left">
-            <img class="tab_avatar" src="static/img/logo.png">
+            <img class="tab_avatar" src="static/img/logo.png" alt="头像">
             <span class="tab_name">热水袋很热</span>
         </div>
         <div class="tab_center">
@@ -24,7 +24,7 @@
                 <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub">
                 <span class="github_name">GitHub</span>
             </a>
-            <img class="tab_qr" src="static/img/qr_logo.png" onclick="openPopup('qr-popup')">
+            <img class="tab_qr" src="static/img/qr_logo.png" alt="二维码" onclick="openPopup('qr-popup')">
         </div>
     </div>
 
@@ -32,9 +32,8 @@
     <div id="dots-container" class="dots_container"></div>
 
     <!-- 右上角大头像 -->
-    <img class="main_avatar" src="static/img/logo.png">
+    <img class="main_avatar" src="static/img/logo.png" alt="头像">
 
-    <!-- 主内容 -->
     <div class="main_content">
         <div class="welcome">
             <span class="text_purple glow_purple">你好</span> 😄 <span class="text_cyan glow_cyan">我是</span>
@@ -46,45 +45,45 @@
             <span class="text_purple text_background">英文名:</span>Albert
             <span class="email_line"><span class="text_purple text_background">邮箱:</span>Albert_ZhuJingChen@126.com</span>
         </div>
+
         <div class="sections">
             <div class="section_title">
-                <img src="static/img/我的主页.png">
-                我的主页
+                <img src="static/img/我的主页.png" alt="">我的主页
             </div>
             <div class="card_list">
-                <a class="card_item" target="_blank" href="https://space.bilibili.com/3690972766538009">
+                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://space.bilibili.com/3690972766538009">
                     <div class="card_left"><h1>B站</h1><p>我的bilibili主页</p></div>
-                    <div class="card_right"><img src="https://www.bilibili.com/favicon.ico"></div>
+                    <div class="card_right"><img src="https://www.bilibili.com/favicon.ico" alt=""></div>
                 </a>
-                <a class="card_item" target="_blank" href="https://github.com/Albert0902">
+                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://github.com/Albert0902">
                     <div class="card_left"><h1>GitHub</h1><p>我的GitHub主页</p></div>
-                    <div class="card_right"><img class="gh_invert" src="https://github.githubassets.com/favicons/favicon.svg"></div>
+                    <div class="card_right"><img class="gh_invert" src="https://github.githubassets.com/favicons/favicon.svg" alt=""></div>
                 </a>
             </div>
+
             <div class="section_title">
-                <img src="static/img/我的技能.png">
-                我的技能
+                <img src="static/img/我的技能.png" alt="">我的技能
             </div>
             <div class="card_list">
                 <div class="card_item">
                     <div class="card_left"><h1>HTML</h1></div>
-                    <div class="card_right"><img src="static/img/HTML.png"></div>
+                    <div class="card_right"><img src="static/img/HTML.png" alt=""></div>
                 </div>
                 <div class="card_item">
                     <div class="card_left"><h1>CSS</h1></div>
-                    <div class="card_right"><img src="static/img/CSS.png"></div>
+                    <div class="card_right"><img src="static/img/CSS.png" alt=""></div>
                 </div>
-                <a class="card_item" target="_blank" href="https://www.python.org/">
+                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://www.python.org/">
                     <div class="card_left"><h1>Python</h1></div>
-                    <div class="card_right"><img src="https://www.python.org/favicon.ico"></div>
+                    <div class="card_right"><img src="https://www.python.org/favicon.ico" alt=""></div>
                 </a>
-                <a class="card_item">
+                <div class="card_item">
                     <div class="card_left"><h1>C++</h1></div>
-                    <div class="card_right"><img src="static/img/C++.png"></div>
-                </a>
-                <a class="card_item" target="_blank" href="https://desktop.turbowarp.org/">
+                    <div class="card_right"><img src="static/img/C++.png" alt=""></div>
+                </div>
+                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://desktop.turbowarp.org/">
                     <div class="card_left"><h1>TurboWarp</h1></div>
-                    <div class="card_right"><img src="https://desktop.turbowarp.org/favicon.ico"></div>
+                    <div class="card_right"><img src="https://desktop.turbowarp.org/favicon.ico" alt=""></div>
                 </a>
             </div>
         </div>
@@ -94,7 +93,7 @@
     <div class="qr_popup" id="qr-popup">
         <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
         <div class="qr_popup_content">
-            <img src="static/img/qr.png" alt="">
+            <img src="static/img/qr.png" alt="二维码">
         </div>
     </div>
 

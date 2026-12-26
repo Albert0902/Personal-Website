@@ -9,14 +9,14 @@
     --card: #142032;
 }
 
-/* 自定义字体 */
+/* 楷体字体 */
 @font-face {
     font-family: "simkai";
     src: url(../fonts/simkai.woff2) format("woff2");
     font-display: swap;
 }
 
-/* 页面主体：字号/间距随视口宽度自适应，宽屏维持原尺寸 */
+/* 页面主体：深蓝网格背景，字号随视口缩放 */
 body {
     min-height: 100vh;
     padding: 88px clamp(16px, 4vw, 40px) 40px;
@@ -30,22 +30,20 @@ body {
     font: bold clamp(36px, 6.5vw, 80px)/1.4 sans-serif;
 }
 
-/* 图片默认不超出容器 */
 img { max-width: 100%; }
 
-/* 通用：字体 / 颜色 / 发光 */
+/* 通用工具类 */
 .font_simkai { font-family: simkai, sans-serif; }
 
 .text_purple { color: var(--purple); }
 .text_cyan   { color: var(--cyan); }
 .text_blue   { color: var(--blue); }
-.text_white  { color: #fff; }
 
 .glow_purple { text-shadow: 0 0 20px var(--purple); }
 .glow_cyan   { text-shadow: 0 0 20px var(--cyan); }
 .glow_blue   { text-shadow: 0 0 20px var(--blue); }
 
-/* 背景圆点 */
+/* 动态背景圆点 */
 .dots_container {
     position: fixed;
     inset: 0;

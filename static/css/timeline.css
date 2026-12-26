@@ -76,7 +76,7 @@
     border-radius: 3px;
 }
 
-/* 窄屏：图标改为流式居中排版，避免负 left 定位把图标推出屏幕 */
+/* 窄屏：图标改为流式排版，避免负 left 把图标推出屏幕 */
 @media (max-width: 640px) {
     .timeline_icons {
         position: static;

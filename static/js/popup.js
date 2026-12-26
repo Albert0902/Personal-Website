@@ -1,17 +1,13 @@
-/* 通用弹窗开关 */
-function openPopup(id) {
+/* 二维码弹窗开关 */
+function setPopup(id, show) {
     const el = document.getElementById(id);
-    if (el) el.classList.add('show');
+    if (el) el.classList.toggle('show', show);
 }
 
-function closePopup(id) {
-    const el = document.getElementById(id);
-    if (el) el.classList.remove('show');
-}
+function openPopup(id) { setPopup(id, true); }
+function closePopup(id) { setPopup(id, false); }
 
 /* 点击弹窗任意位置关闭 */
-document.querySelectorAll('.qr_popup').forEach(function (popup) {
-    popup.addEventListener('click', function () {
-        closePopup(popup.id);
-    });
+document.querySelectorAll('.qr_popup').forEach((popup) => {
+    popup.addEventListener('click', () => closePopup(popup.id));
 });

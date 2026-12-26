@@ -17,11 +17,9 @@
         0 8px 32px rgba(0, 0, 0, .3),
         0 1px 0 rgba(255, 255, 255, .15) inset,
         0 -1px 0 rgba(0, 0, 0, .1) inset;
-    backdrop-filter: blur(60px) saturate(2.2);
-    -webkit-backdrop-filter: blur(60px) saturate(2.2);
 }
 
-/* 玻璃反光高光线 */
+/* 玻璃反光高光 */
 .tab_bar::before {
     content: "";
     position: absolute;
@@ -34,15 +32,15 @@
 }
 
 .tab_left,
-.tab_right,
-.tab_center {
+.tab_center,
+.tab_right {
     display: inline-flex;
     align-items: center;
 }
 
-.tab_left  { justify-self: start; gap: 8px; }
+.tab_left   { justify-self: start; gap: 8px; }
 .tab_center { justify-self: center; }
-.tab_right { justify-self: end; gap: 16px; }
+.tab_right  { justify-self: end; gap: 16px; }
 
 .tab_avatar {
     width: 28px;
@@ -76,7 +74,6 @@
     text-shadow: 0 0 12px rgba(56, 189, 248, .5);
 }
 
-/* 激活下划线 */
 .tab_item.active::after {
     content: "";
     position: absolute;
@@ -115,7 +112,7 @@
     width: 28px;
     height: 28px;
     border-radius: 50%;
-    filter: invert(1); /* 白底黑猫 -> 黑底白猫 */
+    filter: invert(1);
 }
 
 .github_name {
@@ -126,8 +123,15 @@
 
 .tab_github:hover { opacity: 1; transform: scale(1.1); }
 
-/* 其它位置的 GitHub 图标反色：白底黑猫 -> 黑底白猫 */
+/* GitHub 图标反色：白底黑猫 -> 黑底白猫 */
 .gh_invert { filter: invert(1); }
+
+/* 毛玻璃：标签栏 + 卡片悬停 */
+.tab_bar,
+.card_item:hover {
+    backdrop-filter: blur(60px) saturate(2.2);
+    -webkit-backdrop-filter: blur(60px) saturate(2.2);
+}
 
 /* 二维码弹窗 */
 .qr_popup {
@@ -170,7 +174,7 @@
     object-fit: contain;
 }
 
-/* 右上角大头像：随视口缩放，窄屏降低存在感避免遮挡文字 */
+/* 右上角大头像 */
 .main_avatar {
     position: fixed;
     top: clamp(80px, 8vw, 110px);
@@ -228,14 +232,12 @@
 
 .section_title:not(:first-child) { margin-top: 10px; }
 
-.section_title svg,
 .section_title img {
     position: relative;
     top: 1px;
     width: clamp(28px, 3.5vw, 40px);
     height: clamp(28px, 3.5vw, 40px);
     margin-right: 8px;
-    fill: #fff;
 }
 
 .card_list {
@@ -260,12 +262,7 @@
     transition: transform .2s, backdrop-filter .2s;
 }
 
-/* 悬停毛玻璃：底色不变，仅叠加背景模糊 */
-.card_item:hover {
-    backdrop-filter: blur(60px) saturate(2.2);
-    -webkit-backdrop-filter: blur(60px) saturate(2.2);
-    transform: translateY(-2px);
-}
+.card_item:hover { transform: translateY(-2px); }
 
 .card_left { flex: 1; }
 
@@ -289,17 +286,15 @@
     height: 40px;
 }
 
-.card_right img,
-.card_right svg {
+.card_right img {
     width: 36px;
     height: 36px;
     transition: transform .3s;
 }
 
-.card_item:hover .card_right img,
-.card_item:hover .card_right svg { transform: scale(1.1); }
+.card_item:hover .card_right img { transform: scale(1.1); }
 
-/* 窄屏：大头像降为半透明背景，避免遮挡文字 */
+/* 窄屏适配 */
 @media (max-width: 720px) {
     .main_avatar { opacity: .18; }
     .tab_name,
