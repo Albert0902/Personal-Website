@@ -1,9 +1,0 @@
-/* 时间线页 */
-.timeline-list { max-width: 720px; list-style: none; padding: 0 0 0 22px; border-left: 2px solid var(--border); }
-.timeline-list li { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; transition: transform .2s ease, box-shadow .2s ease; }
-.timeline-list li:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-.timeline-list li::before { content: ""; position: absolute; top: 30px; left: -30px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-hi); box-shadow: 0 0 0 4px var(--accent-soft); }
-.timeline-item { display: flex; align-items: center; gap: 16px; }
-.timeline-item img { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; }
-.timeline-title { font-size: 17px; font-weight: 700; }
-.timeline-date { font-size: 12.5px; color: var(--text-sub); margin-top: 2px; }
