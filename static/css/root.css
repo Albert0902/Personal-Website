@@ -106,7 +106,7 @@ html[data-theme="dark"] .card-icon img.invert { filter: invert(1); }
 .qr_popup_content { position: relative; max-width: 90vw; max-height: 90vh; }
 .qr_popup_content img { max-width: 100%; max-height: 70vh; object-fit: contain; }
 
-main, .nav, .footer { position: relative; z-index: 1; }
+main, .footer { position: relative; z-index: 1; }
 
 @media (max-width: 960px) {
   .cards, .cards.five { grid-template-columns: repeat(2, 1fr); }
