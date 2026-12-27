@@ -15,3 +15,5 @@
 
 /* 首页：卡片图标 */
 .card-icon.skill img { width: 28px; height: 28px; }
+.card-icon.app { background: none; }
+.card-icon.app img { width: 42px; height: 42px; border-radius: 11px; }
