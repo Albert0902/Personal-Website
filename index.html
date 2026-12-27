@@ -1,103 +1,193 @@
 ﻿<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>热水袋很热</title>
-    <link rel="icon" type="image/png" href="static/img/logo.png">
-    <link rel="stylesheet" href="static/css/root.css">
-    <link rel="stylesheet" href="static/css/index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热水袋很热</title>
+  <meta name="description" content="热水袋很热（Albert）的个人网站：B站、GitHub、我的技能与时间线。网站完全开源。">
+  <link rel="icon" type="image/png" href="static/img/logo.png">
+  <link rel="stylesheet" href="static/css/root.css">
+  <link rel="stylesheet" href="static/css/index.css">
 </head>
 <body>
-    <!-- 顶部玻璃标签栏 -->
-    <div class="tab_bar">
-        <div class="tab_left">
-            <img class="tab_avatar" src="static/img/logo.png" alt="头像">
-            <span class="tab_name">热水袋很热</span>
-        </div>
-        <div class="tab_center">
-            <a class="tab_item active" href="#">首页</a>
-            <a class="tab_item" href="timeline.html">时间线</a>
-        </div>
-        <div class="tab_right">
-            <a class="tab_github" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer">
-                <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub">
-                <span class="github_name">GitHub</span>
-            </a>
-            <img class="tab_qr" src="static/img/qr_logo.png" alt="二维码" onclick="openPopup('qr-popup')">
-        </div>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <img class="brand-mark" src="static/img/logo.png" alt="头像">
+        <span class="brand-name">热水袋很热</span>
+        <span class="brand-tag">首页</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#links">我的主页</a>
+        <a href="#skills">我的技能</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="timeline.html" aria-label="时间线" title="时间线">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </a>
+        <a class="icon-btn" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer" aria-label="GitHub 源码" title="GitHub 源码">
+          <img class="gh-mark" src="https://github.githubassets.com/favicons/favicon.svg" alt="">
+        </a>
+        <button class="icon-btn" type="button" onclick="openPopup('qr-popup')" aria-label="二维码" title="二维码">
+          <img class="qr-mark" src="static/img/qr_logo.png" alt="">
+        </button>
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+          <svg viewBox="0 0 24 24" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg viewBox="0 0 24 24" class="icon-moon" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- 动态背景圆点 -->
-    <div id="dots-container" class="dots_container"></div>
-
-    <!-- 右上角大头像 -->
-    <img class="main_avatar" src="static/img/logo.png" alt="头像">
-
-    <div class="main_content">
-        <div class="welcome">
-            <span class="text_purple glow_purple">你好</span> 😄 <span class="text_cyan glow_cyan">我是</span>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="pill"><span class="dot"></span> 个人网站 · 上海 · 四年级小学生</div>
+          <h1>你好 😄 我是<br><span class="grad">热水袋很热</span></h1>
+          <p class="lead">🧑🏻‍💻我是一个四年级的小学生，但是编程也不厉害🧑🏻‍💻</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#links">看看我的主页</a>
+            <a class="btn btn-ghost" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer">看看网站源码</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>网名</strong>热水袋很热</span>
+            <span><strong>英文名</strong>Albert</span>
+            <span><strong>网站</strong>albert.sarl</span>
+          </div>
         </div>
-        <div><span class="text_blue glow_blue font_simkai">热水袋很热</span></div>
-        <h1 class="intro_text">🧑🏻‍💻我是一个四年级的小学生，但是编程也不厉害🧑🏻‍💻</h1>
-        <div class="description">
-            <span class="text_purple text_background">网名:</span>热水袋很热
-            <span class="text_purple text_background">英文名:</span>Albert
-            <span class="email_line"><span class="text_purple text_background">邮箱:</span>Albert_ZhuJingChen@126.com</span>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <img src="static/img/logo.png" alt="头像">
+            <div class="profile-name">热水袋很热</div>
+            <div class="profile-sub">Albert · 上海</div>
+            <div class="profile-line"></div>
+            <div class="profile-row"><span>网名</span><span>热水袋很热</span></div>
+            <div class="profile-row"><span>英文名</span><span>Albert</span></div>
+            <div class="profile-row"><span>邮箱</span><span>Albert_ZhuJingChen@126.com</span></div>
+          </div>
+          <div class="mock-caption">我的名片 · 网站完全开源</div>
         </div>
+      </div>
+    </section>
 
-        <div class="sections">
-            <div class="section_title">
-                <img src="static/img/我的主页.png" alt="">我的主页
-            </div>
-            <div class="card_list">
-                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://space.bilibili.com/3690972766538009">
-                    <div class="card_left"><h1>B站</h1><p>我的bilibili主页</p></div>
-                    <div class="card_right"><img src="https://www.bilibili.com/favicon.ico" alt=""></div>
-                </a>
-                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://github.com/Albert0902">
-                    <div class="card_left"><h1>GitHub</h1><p>我的GitHub主页</p></div>
-                    <div class="card_right"><img class="gh_invert" src="https://github.githubassets.com/favicons/favicon.svg" alt=""></div>
-                </a>
-            </div>
-
-            <div class="section_title">
-                <img src="static/img/我的技能.png" alt="">我的技能
-            </div>
-            <div class="card_list">
-                <div class="card_item">
-                    <div class="card_left"><h1>HTML</h1></div>
-                    <div class="card_right"><img src="static/img/HTML.png" alt=""></div>
-                </div>
-                <div class="card_item">
-                    <div class="card_left"><h1>CSS</h1></div>
-                    <div class="card_right"><img src="static/img/CSS.png" alt=""></div>
-                </div>
-                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://www.python.org/">
-                    <div class="card_left"><h1>Python</h1></div>
-                    <div class="card_right"><img src="https://www.python.org/favicon.ico" alt=""></div>
-                </a>
-                <div class="card_item">
-                    <div class="card_left"><h1>C++</h1></div>
-                    <div class="card_right"><img src="static/img/C++.png" alt=""></div>
-                </div>
-                <a class="card_item" target="_blank" rel="noopener noreferrer" href="https://desktop.turbowarp.org/">
-                    <div class="card_left"><h1>TurboWarp</h1></div>
-                    <div class="card_right"><img src="https://desktop.turbowarp.org/favicon.ico" alt=""></div>
-                </a>
-            </div>
+    <section class="section" id="links">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">My Links</span>
+          <h2>我的主页</h2>
+          <p>平时做视频和写代码的地方，欢迎来看看。</p>
         </div>
+        <div class="cards two">
+          <a class="card" href="https://space.bilibili.com/3690972766538009" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon"><img src="https://www.bilibili.com/favicon.ico" alt=""></div>
+            <h3>B站</h3>
+            <p>我的 bilibili 主页</p>
+          </a>
+          <a class="card" href="https://github.com/Albert0902" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon"><img class="invert" src="https://github.githubassets.com/favicons/favicon.svg" alt=""></div>
+            <h3>GitHub</h3>
+            <p>我的 GitHub 主页</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Skills</span>
+          <h2>我的技能</h2>
+          <p>正在学的东西，会一点点，但还在继续学。</p>
+        </div>
+        <div class="cards five">
+          <div class="card">
+            <div class="card-icon skill"><img src="static/img/HTML.png" alt=""></div>
+            <h3>HTML</h3>
+            <p>网页骨架</p>
+          </div>
+          <div class="card">
+            <div class="card-icon skill"><img src="static/img/CSS.png" alt=""></div>
+            <h3>CSS</h3>
+            <p>样式与动效</p>
+          </div>
+          <a class="card" href="https://www.python.org/" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon skill"><img src="https://www.python.org/favicon.ico" alt=""></div>
+            <h3>Python</h3>
+            <p>正在学习</p>
+          </a>
+          <div class="card">
+            <div class="card-icon skill"><img src="static/img/C++.png" alt=""></div>
+            <h3>C++</h3>
+            <p>正在学习</p>
+          </div>
+          <a class="card" href="https://desktop.turbowarp.org/" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon skill"><img src="https://desktop.turbowarp.org/favicon.ico" alt=""></div>
+            <h3>TurboWarp</h3>
+            <p>Scratch 编程</p>
+          </a>
+        </div>
+        <div class="note"><strong>荣誉：</strong>AICE Python 语言七级 · 2026.09.21，更多记录写在<a href="timeline.html">时间线</a>里。</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">About</span>
+          <h2>关于我</h2>
+          <p>几句话介绍，还有这个网站本身。</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature">
+            <h4>我是谁</h4>
+            <p>网名热水袋很热，英文名 Albert，住在上海，是一个四年级的小学生。最近在学 Python 和 Scratch。</p>
+          </div>
+          <div class="feature">
+            <h4>网站怎么做的</h4>
+            <p>纯静态站点，HTML + CSS + 原生 JavaScript，没有用框架。二维码弹窗和深浅主题都是自己写的。</p>
+          </div>
+          <div class="feature">
+            <h4>联系方式</h4>
+            <p>邮箱 Albert_ZhuJingChen@126.com；也可以在 B站 或 GitHub 上找到我。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beta" id="opensource">
+      <div class="wrap beta-box">
+        <div>
+          <span class="eyebrow">Open Source</span>
+          <h2>这个网站完全开源</h2>
+          <p>源码公开在 GitHub，采用 Apache 协议。想看看怎么写、或者提点建议，都欢迎。</p>
+          <a class="btn btn-primary" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer">去 GitHub 看源码</a>
+        </div>
+        <div class="badge">
+          <img src="static/img/logo.png" alt="热水袋很热">
+          <div class="badge-sub">albert.sarl · 个人网站</div>
+          <div class="badge-line"></div>
+          <div class="badge-note">Apache 协议 · 源码完全公开</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>热水袋很热 · Albert</span>
+      <span>网站完全开源 · Apache 协议</span>
     </div>
+  </footer>
 
-    <!-- 二维码弹窗 -->
-    <div class="qr_popup" id="qr-popup">
-        <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
-        <div class="qr_popup_content">
-            <img src="static/img/qr.png" alt="二维码">
-        </div>
-    </div>
+  <div class="qr_popup" id="qr-popup">
+    <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
+    <div class="qr_popup_content"><img src="static/img/qr.png" alt="二维码"></div>
+  </div>
 
-    <script src="static/js/dots.js"></script>
-    <script src="static/js/popup.js"></script>
+  <script src="static/js/popup.js"></script>
+  <script src="static/js/theme.js"></script>
 </body>
 </html>

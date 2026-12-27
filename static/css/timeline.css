@@ -1,90 +1,9 @@
-/* 时间线页面 */
-.main_content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.timeline_section {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    max-width: 900px;
-    margin-bottom: clamp(24px, 4vw, 40px);
-}
-
-.timeline_title {
-    margin-bottom: 16px;
-    font-size: clamp(17px, 2.5vw, 20px);
-    font-weight: 800;
-    text-align: center;
-}
-
-.timeline_list {
-    max-width: 500px;
-    margin: 0 auto;
-    padding-left: 8px;
-    list-style: none;
-}
-
-.timeline_list li {
-    position: relative;
-    padding: 15px 0 0 15px;
-    border-left: 2px solid rgba(255, 255, 255, .2);
-}
-
-.timeline_dot {
-    position: absolute;
-    top: 22px;
-    left: -6px;
-    width: 8px;
-    height: 8px;
-    background: #fff;
-    border: 2px solid #fff;
-    border-radius: 50%;
-    transform: translateY(-50%);
-}
-
-.timeline_list li:first-child .timeline_dot { background-color: #aaffcd; }
-
-.timeline_text {
-    display: flex;
-    flex-direction: column;
-    font-size: clamp(13px, 1.8vw, 15px);
-    font-weight: normal;
-    transform: translateY(-10px);
-    transition: transform .25s;
-}
-
-.timeline_text div:last-child {
-    margin-top: 4px;
-    font-size: 12px;
-    opacity: .5;
-}
-
-.timeline_icons {
-    position: absolute;
-    top: 4px;
-    left: -60px;
-    display: flex;
-    gap: 6px;
-}
-
-.timeline_icon {
-    width: clamp(36px, 6vw, 45px);
-    height: clamp(36px, 6vw, 45px);
-    border-radius: 3px;
-}
-
-/* 窄屏：图标改为流式排版，避免负 left 把图标推出屏幕 */
-@media (max-width: 640px) {
-    .timeline_icons {
-        position: static;
-        justify-content: flex-start;
-        margin: 0 0 6px 0;
-    }
-    .timeline_text {
-        align-items: flex-start;
-        transform: none;
-    }
-}
+/* 时间线页 */
+.timeline-list { max-width: 720px; list-style: none; padding: 0 0 0 22px; border-left: 2px solid var(--border); }
+.timeline-list li { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; transition: transform .2s ease, box-shadow .2s ease; }
+.timeline-list li:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.timeline-list li::before { content: ""; position: absolute; top: 30px; left: -30px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-hi); box-shadow: 0 0 0 4px var(--accent-soft); }
+.timeline-item { display: flex; align-items: center; gap: 16px; }
+.timeline-item img { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; }
+.timeline-title { font-size: 17px; font-weight: 700; }
+.timeline-date { font-size: 12.5px; color: var(--text-sub); margin-top: 2px; }

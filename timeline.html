@@ -1,64 +1,94 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>热水袋很热 - 时间线</title>
-    <link rel="icon" type="image/png" href="static/img/logo.png">
-    <link rel="stylesheet" href="static/css/root.css">
-    <link rel="stylesheet" href="static/css/index.css">
-    <link rel="stylesheet" href="static/css/timeline.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热水袋很热 - 时间线</title>
+  <meta name="description" content="热水袋很热的时间线：荣誉与学习记录。">
+  <link rel="icon" type="image/png" href="static/img/logo.png">
+  <link rel="stylesheet" href="static/css/root.css">
+  <link rel="stylesheet" href="static/css/timeline.css">
 </head>
 <body>
-    <!-- 顶部玻璃标签栏 -->
-    <div class="tab_bar">
-        <div class="tab_left">
-            <img class="tab_avatar" src="static/img/logo.png" alt="头像">
-            <span class="tab_name">热水袋很热</span>
-        </div>
-        <div class="tab_center">
-            <a class="tab_item" href="index.html">首页</a>
-            <a class="tab_item active" href="#">时间线</a>
-        </div>
-        <div class="tab_right">
-            <a class="tab_github" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer">
-                <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub">
-                <span class="github_name">GitHub</span>
-            </a>
-            <img class="tab_qr" src="static/img/qr_logo.png" alt="二维码" onclick="openPopup('qr-popup')">
-        </div>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="static/img/logo.png" alt="头像">
+        <span class="brand-name">热水袋很热</span>
+        <span class="brand-tag">时间线</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="#honors" class="active">时间线</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="index.html" aria-label="首页" title="首页">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
+        </a>
+        <a class="icon-btn" href="https://github.com/Albert0902/Personal-Website" target="_blank" rel="noopener noreferrer" aria-label="GitHub 源码" title="GitHub 源码">
+          <img class="gh-mark" src="https://github.githubassets.com/favicons/favicon.svg" alt="">
+        </a>
+        <button class="icon-btn" type="button" onclick="openPopup('qr-popup')" aria-label="二维码" title="二维码">
+          <img class="qr-mark" src="static/img/qr_logo.png" alt="">
+        </button>
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+          <svg viewBox="0 0 24 24" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg viewBox="0 0 24 24" class="icon-moon" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- 动态背景圆点 -->
-    <div id="dots-container" class="dots_container"></div>
-
-    <div class="main_content">
-        <div class="timeline_section">
-            <div class="timeline_title">荣誉</div>
-            <ul class="timeline_list">
-                <li>
-                    <div class="timeline_dot"></div>
-                    <div class="timeline_icons">
-                        <img class="timeline_icon" src="https://www.python.org/favicon.ico" alt="">
-                    </div>
-                    <div class="timeline_text">
-                        <div>AICE Python语言七级</div>
-                        <div>2026.09.21</div>
-                    </div>
-                </li>
-            </ul>
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="pill"><span class="dot"></span> 时间线 · 荣誉与学习记录</div>
+          <h1>我的<span class="grad">时间线</span></h1>
+          <p class="lead">把拿到的荣誉和学过的事记在这里，以后慢慢补。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#honors">看看荣誉</a>
+            <a class="btn btn-ghost" href="index.html">回到首页</a>
+          </div>
         </div>
-    </div>
+      </div>
+    </section>
 
-    <!-- 二维码弹窗 -->
-    <div class="qr_popup" id="qr-popup">
-        <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
-        <div class="qr_popup_content">
-            <img src="static/img/qr.png" alt="二维码">
+    <section class="section section-alt" id="honors">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Honors</span>
+          <h2>荣誉</h2>
+          <p>目前只有一条，以后会更多。</p>
         </div>
-    </div>
+        <ul class="timeline-list">
+          <li>
+            <div class="timeline-item">
+              <img src="https://www.python.org/favicon.ico" alt="">
+              <div>
+                <div class="timeline-title">AICE Python语言七级</div>
+                <div class="timeline-date">2026.09.21</div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-    <script src="static/js/dots.js"></script>
-    <script src="static/js/popup.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>热水袋很热 · Albert</span>
+      <span>网站完全开源 · Apache 协议</span>
+    </div>
+  </footer>
+
+  <div class="qr_popup" id="qr-popup">
+    <div class="qr_popup_bg" onclick="closePopup('qr-popup')"></div>
+    <div class="qr_popup_content"><img src="static/img/qr.png" alt="二维码"></div>
+  </div>
+
+  <script src="static/js/popup.js"></script>
+  <script src="static/js/theme.js"></script>
 </body>
 </html>
